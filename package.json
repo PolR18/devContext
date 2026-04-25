@@ -1,0 +1,57 @@
+{
+  "name": "dev-context",
+  "displayName": "dev-context",
+  "description": "Automatic developer context checkpoints",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.108.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "*"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "devcontext.openFrequentApp",
+        "title": "DevContext: Open Frequent App"
+      },
+      {
+        "command": "devcontext.openContextFlow",
+        "title": "DevContext: Open Context Flow"
+      },
+      {
+        "command": "devcontext.resetFlow",
+        "title": "DevContext: Reset Flow"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "devcontext.openContextFlow",
+        "key": "control+cmd+alt+y",
+        "mac": "control+cmd+alt+y"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.108.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "typescript-eslint": "^8.56.1",
+    "eslint": "^9.39.3",
+    "typescript": "^5.9.3",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}

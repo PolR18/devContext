@@ -1,0 +1,6 @@
+Contexto: 
+    Motivo del checkpoint
+    Resumen por tipo de archivo
+    Comando de VS Code para ver el último checkpoint
+    Panel webview bonito
+    Resumen con IA
